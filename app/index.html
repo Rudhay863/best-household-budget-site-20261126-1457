@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rumah Kenanga — Household Budget</title>
+<meta name="description" content="A household budget site for the Kenanga family: income, spending, budgets, savings goals and reports for September to November 2026.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="wordmark" href="#/">
+      <span class="wordmark-mark" aria-hidden="true">K</span>
+      <span class="wordmark-text"><span class="wordmark-name">Rumah Kenanga</span><span class="wordmark-sub">Household budget · Bandung</span></span>
+    </a>
+    <div id="month-switcher"></div>
+  </div>
+  <nav class="site-nav" aria-label="Sections">
+    <div class="container nav-inner" id="nav"></div>
+  </nav>
+</header>
+
+<main class="container" id="view" aria-live="polite"></main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>Figures are the Kenanga household's real ledger for September to November 2026. Changes you make are saved in this browser only.</p>
+    <button type="button" class="link-btn" id="reset-data">Reset demo data</button>
+  </div>
+</footer>
+
+<noscript><p class="noscript-note">This budget site needs JavaScript to show its pages and charts.</p></noscript>
+<script type="module" src="./js/app.js"></script>
+</body>
+</html>
